@@ -1,0 +1,74 @@
+body{
+    background-color: rgb(181, 195, 245)
+}
+.he{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(92, 87, 234);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 20px;
+    border: solid;
+    width: 95%;
+    max-width: 1200px;
+    margin:20px auto;
+    /* align-items: center; */
+}
+.nav{
+    min-height: 100%;
+    width: fit-content;
+    display: flex;
+    align-items: flex-end;
+    gap:20px;
+    
+}
+.nav a{
+color: black;
+}
+.h{
+    min-height: 70px;
+    padding: 0%;
+    width: fit-content;
+    color: rgb(13, 4, 4);
+        display: flex;
+        align-items: start;
+}
+.h h1{
+    margin: 0%;
+}
+
+
+h2{
+   
+    text-align: center;
+    
+}
+.container{
+   display: flex;
+   justify-content: space-evenly;
+   background-color: rgb(92, 87, 234);
+   padding: 20px;
+   border-radius: 20px;
+   border: solid;
+   width: 80%;
+   margin: 30px auto;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    border: none;
+    background-color: rgb(219, 223, 248);
+    text-align: center;
+    padding: 20px;
+    width: 220px;
+    border-radius: 20px;
+    box-shadow: rgb(0, 0, 0);
+    box-shadow: 0px 50px 50px rgba(0,0,0,0.2);
+    
+}
+.button{
+    border-radius: 20px;
+    cursor: pointer;
+    padding: 10px;
+    background-color: rgb(81, 81, 247);
+    font-weight: bold;
